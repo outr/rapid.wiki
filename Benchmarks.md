@@ -1,2 +1,1 @@
-Preliminary benchmark comparing baseline cost of cats-effect IO vs Rapid:
-https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/rapid/refs/heads/master/benchmark/benchmarks.json
+[Version 0.1.0 Benchmark](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/rapid/refs/heads/master/benchmark/results/benchmarks-0.1.0.json)
