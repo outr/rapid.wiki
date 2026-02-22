@@ -1,3 +1,5 @@
+[Version 2.7.0 Benchmark](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/rapid/refs/heads/master/benchmark/results/benchmarks-2.7.0.json)
+
 [Version 2.0.0 Benchmark](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/rapid/refs/heads/master/benchmark/results/benchmarks-2.0.0.json)
 
 [Version 1.0.0 Benchmark](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/outr/rapid/refs/heads/master/benchmark/results/benchmarks-1.0.0.json)
